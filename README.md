@@ -208,13 +208,13 @@ uk-road-accident-analysis/
 ## 14. Screenshots
 
 ### Overview
-![Overview](screenshots/overview.png)
+![Overview](https://github.com/Sounak-Kundu/Road-Accident-Analysis-Dashboard/blob/main/Overview.png)
 
 ### Trends & Risk
-![Trends and Risk](screenshots/trends-and-risk.png)
+![Trends and Risk](https://github.com/Sounak-Kundu/Road-Accident-Analysis-Dashboard/blob/main/Trends%20%26%20Risk%20%20.png)
 
 ### Forecast & Data QA
-![Forecast and Data QA](screenshots/forecast-and-data-qa.png)
+![Forecast and Data QA](https://github.com/Sounak-Kundu/Road-Accident-Analysis-Dashboard/blob/main/Forecasting.png)
 
 ---
 
